@@ -1,0 +1,93 @@
+Machine Learning in Engineering Science 
+National Cheng Kung University                        Department of Engineering Science   
+Instructor: Chi-Hua Yu 
+ 
+HW 1 
+Programming, Due 23:59, Monday, March 30th, 2026 
+Guidelines 
+1. HW Submission Deadline: Monday (03/30) at 23:59. 
+2. HW Grading: HW score 120%. 
+3. Filename Requirements: Incorrect filenames will result in a score of 0. 
+i. Lab: Please name the folder as StudentID_HW_Number (e.g., N96091350_HW_1). Put 
+all files into this folder, compress it, and upload it to the course website (e.g., 
+N96091350_HW_1.zip). 
+4. Code Comments: Your code must include comments. 
+5. Late Submission Policy: If you fail to submit on time, you may upload the assignment to Moodle 
+by Tuesday (03/31) at 23:59. However, late submissions will be graded at 80% of the 
+original score. No submissions will be accepted after this extended deadline. 
+6. Submission Areas: On-time submissions should be uploaded to the "HW1 On-time Submission 
+Area." Late submissions should be uploaded to the "HW1 Late Submission Area." 
+Plagiarism is strictly prohibited. Both the plagiarist and the person who provided the work will 
+receive a score of 0 for this assignment. 
+ 
+ 
+ 
+ 
+  
+
+--- PAGE BREAK ---
+
+Machine Learning in Engineering Science 
+National Cheng Kung University                        Department of Engineering Science   
+Instructor: Chi-Hua Yu 
+ 
+1. Objective 
+This assignment focuses on Agentic Software Development. You will act as a manager, orchestrating 
+AI agents within the Google Antigravity IDE to plan, code, and evaluate a stock price prediction 
+system. The goal is to move beyond manual coding and master t he art of AI orchestration. You are 
+expected to demonstrate critical thinking by overseeing the logic of the AI agents, ensuring they 
+follow financial common sense and academic integrity. This exercise will help you understand the 
+efficiency gains of using  agentic workflows while maintaining human oversight to prevent logical 
+errors like look-ahead bias. 
+ 
+2. Task Requirements 
+ Environment: Must use Google Antigravity IDE. 
+ Data Source: Use yfinance to fetch S&P 500 (^GSPC) data. 
+ Period: start='2021-01-01', end='2025-12-31'. 
+ Algorithms: Compare the following two models: XGBoost、Random Forest 
+ Evaluation Metric: Mean Squared Error (MSE). 
+ Data Splitting (Mandatory): 
+To ensure a fair comparison, you must split the data chronologically with no random shuffling. 
+Training Set: 2021-01-01 to 2024-12-31. 
+Testing Set: 2025-01-01 to 2025-12-31. 
+  
+
+--- PAGE BREAK ---
+
+Machine Learning in Engineering Science 
+National Cheng Kung University                        Department of Engineering Science   
+Instructor: Chi-Hua Yu 
+ 
+3. Deliverables and Grading (Total: 120%) 
+I. AI Agent Implementation Plan (30%) 
+Before coding, prompt the Agent to generate a comprehensive plan. Evaluation is based on the 
+precision of your prompts and the logical soundness of the resulting plan. 
+ Format: Final Plan in PDF. 
+ 
+II. Executable Python Code (50%) 
+Must include data preprocessing, model training, and visualization of actual vs. predicted prices. 
+Criteria include logical correctness and accuracy of MSE calculations. 
+ Format: Please compress your .py or .ipynb files into a single .zip or .rar archive before 
+uploading. 
+ 
+III. Demonstration Video (40%) 
+Duration: 1.5 to 3 minutes. 
+Content: Showcase program results, compare manual coding vs. managing agents, and analyze why 
+one model outperformed the other based on the MSE. 
+  
+
+--- PAGE BREAK ---
+
+Machine Learning in Engineering Science 
+National Cheng Kung University                        Department of Engineering Science   
+Instructor: Chi-Hua Yu 
+ 
+4. Submission 
+ Implementation Plan: Please upload your final implementation plan in PDF format directly to 
+Moodle. 
+ Demonstration Video: Host your video on YouTube and paste the URL link into the comment 
+section of the Moodle submission area. 
+ Source Code and GitHub: All .py or .ipynb files must be uploaded to a GitHub repository. You 
+must provide the GitHub repository URL in your Moodle submission. 
+ File Archive: In addition to the GitHub link, you must compress all your code files into a 
+single .zip or .rar archive and upload it to the Moodle submission area. 
